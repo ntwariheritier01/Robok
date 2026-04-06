@@ -1,0 +1,13 @@
+{
+  "name": "robok-backend",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node auth-server.js",
+    "start": "node auth-server.js"
+  },
+  "dependencies": {
+    "mongodb": "^7.1.1"
+  }
+}

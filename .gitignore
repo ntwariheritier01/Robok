@@ -1,0 +1,20 @@
+node_modules/
+backend/node_modules/
+robok/node_modules/
+.env
+
+dist
+*.log
+*.env
+coverage
+.DS_Store
+
+# Ignore IDE specific files
+.vscode/
+.idea/
+# Ignore OS specific files
+Thumbs.db
+Desktop.ini
+
+
+
